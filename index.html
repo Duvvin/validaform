@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ValidaForm</title>
+    <link rel="stylesheet" href="./src/styles.css" type="text/css">
+</head>
+<body>
+    <header>
+        <div id="logo">
+            <h1>Valida<span>Form</span></h1>
+        </div>
+    </header>
+    <div class="container">
+        <div class="titulo">
+            <h2>Formulário</h2>
+        </div>
+        <div class="form">
+            <form action="/" method="POST" class="form">
+                <label for="nome">Nome:</label>
+                    <input type="text" name="nome" id="nome" class="validar">
+                <label for="sobrenome">Sobrenome:</label>
+                    <input type="text" name="sobrenome" id="sobrenome" class="validar">
+                <label for="email">Email:</label>
+                    <input type="email" name="email" class="validar" id="email">
+                <label for="cpf">CPF:</label>
+                    <input type="text" name="cpf" class="validar cpf" id="cpf">
+                <button type="submit" id="btn">Enviar</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="./src/validaCPF.js"></script>
+    <script src="./src/script.js"></script>
+</body>
+</html>
